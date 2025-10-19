@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YumExpress | Confirm Order</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🍔 YumExpress</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="cart.html">Cart</a>
+      <a href="about.html">About</a>
+      <button id="modeToggle">🌙</button>
+    </nav>
+  </header>
+
+  <section class="confirm">
+    <h2>Confirm Your Order</h2>
+    <div id="orderSummary"></div>
+
+    <form id="orderForm">
+      <h3>Enter Your Details</h3>
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="text" id="address" placeholder="Delivery Address" required>
+      <input type="tel" id="phone" placeholder="Phone Number" required>
+      <button type="submit" class="btn">Place Order</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 YumExpress. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
